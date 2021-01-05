@@ -1,0 +1,1 @@
+Muallif: Otabek Sadiridinov
